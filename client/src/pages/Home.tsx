@@ -228,7 +228,7 @@ function StepTitle({ n, title, done, hint, link }: { n: number; title: string; d
     <div className="step-title">
       <span className={`step-num ${done ? "done" : ""}`} aria-hidden="true">{done ? <Check size={14} /> : n}</span>
       <h3>{title}</h3>
-      {link && <a className="step-link" href={link.href}>{link.label}</a>}
+      {link && <a className="step-link" href={link.href} target="_blank" rel="noopener noreferrer">{link.label}</a>}
       {hint && <span className="step-hint">{hint}</span>}
     </div>
   );
