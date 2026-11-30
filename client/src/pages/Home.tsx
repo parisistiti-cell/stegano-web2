@@ -769,7 +769,7 @@ export default function Home() {
                   </div>
                 )}
               </> : <>
-                <StepTitle n={2} title="Clé secrète" done={!!password} hint="MÊME CLÉ QUE L’ENCODAGE" link={{ href: "https://parisistiti-cell.github.io/stegano-web2", label: "Retrouver une clé" }} />
+                <StepTitle n={2} title="Clé secrète" done={!!password} hint="MÊME CLÉ QUE L’ENCODAGE" link={{ href: "https://parisistiti-cell.github.io/stegano-web2/cl%C3%A9.html", label: "Retrouver une clé" }} />
                 <label className="field-label" htmlFor="decode-key">CLÉ</label>
                 {keyInput("decode-key", password, setPassword, "Entrez la clé de déchiffrement")}
                 <button className="primary-action full-width" onClick={() => void decode()} disabled={isBusy || !!decodeBlocker} aria-describedby="action-reason">
